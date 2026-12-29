@@ -1,0 +1,24 @@
+{
+  "name": "Canada · Salmon production",
+  "hosts": [
+    "www150.statcan.gc.ca"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "ca_salmon_production",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "CA_SALMON_PRODUCTION_ANNUAL.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "CA_SALMON_PRODUCTION_ANNUAL.csv"
+      ]
+    }
+  ]
+}
